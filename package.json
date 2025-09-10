@@ -1,0 +1,26 @@
+ {
+  "name": "coursesmodules",
+  "version": "1.0.0",
+  "description": "Projeto de exemplo para prática de relacionamento N:N com Prisma.js e SQLite",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "studio": "prisma studio",
+    "reset": "prisma migrate reset --force"
+  },
+  "keywords": [
+    "prisma",
+    "sqlite",
+    "nodejs",
+    "many-to-many",
+    "exercicio"
+  ],
+  "author": "Seu Nome",
+  "license": "ISC",
+  "devDependencies": {
+    "prisma": "^5.19.1"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.19.1"
+  }
+} 
